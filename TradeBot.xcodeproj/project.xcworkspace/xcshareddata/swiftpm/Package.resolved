@@ -1,0 +1,42 @@
+{
+  "originHash" : "576a9eaac33cda9db63057bd3fb699a58e4507c610edee5e84a532ba90c1f199",
+  "pins" : [
+    {
+      "identity" : "beet-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/metaplex-foundation/beet-swift.git",
+      "state" : {
+        "revision" : "e4708bf28b55ce42727006c1cb7882f069d07bd8",
+        "version" : "1.0.7"
+      }
+    },
+    {
+      "identity" : "secp256k1.swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Boilertalk/secp256k1.swift.git",
+      "state" : {
+        "revision" : "cd187c632fb812fd93711a9f7e644adb7e5f97f0",
+        "version" : "0.1.7"
+      }
+    },
+    {
+      "identity" : "starscream",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/daltoniam/Starscream.git",
+      "state" : {
+        "revision" : "c6bfd1af48efcc9a9ad203665db12375ba6b145a",
+        "version" : "4.0.8"
+      }
+    },
+    {
+      "identity" : "tweetnacl-swiftwrap",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/bitmark-inc/tweetnacl-swiftwrap.git",
+      "state" : {
+        "revision" : "f8fd111642bf2336b11ef9ea828510693106e954",
+        "version" : "1.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}

@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8F018CF22EE3277500C09881 /* env.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8F018CF12EE3276800C09881 /* env.plist */; };
+		8F018D1A2EE61A0200C09881 /* Solana in Frameworks */ = {isa = PBXBuildFile; productRef = 8F018D192EE61A0200C09881 /* Solana */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		8F018CD12EE2668A00C09881 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,13 +32,15 @@
 		8F018CBA2EE2668600C09881 /* TradeBot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TradeBot.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8F018CD02EE2668A00C09881 /* TradeBotTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TradeBotTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		8F018CDA2EE2668A00C09881 /* TradeBotUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TradeBotUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8F018CF12EE3276800C09881 /* env.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = env.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		8F018CE22EE2668A00C09881 /* Exceptions for "TradeBot" folder in "TradeBot" target */ = {
+		8F018D272EE62B1B00C09881 /* Exceptions for "TradeBot" folder in "TradeBot" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
+				Untitled.swift,
 			);
 			target = 8F018CB92EE2668600C09881 /* TradeBot */;
 		};
@@ -43,7 +50,7 @@
 		8F018CBC2EE2668600C09881 /* TradeBot */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				8F018CE22EE2668A00C09881 /* Exceptions for "TradeBot" folder in "TradeBot" target */,
+				8F018D272EE62B1B00C09881 /* Exceptions for "TradeBot" folder in "TradeBot" target */,
 			);
 			path = TradeBot;
 			sourceTree = "<group>";
@@ -65,6 +72,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8F018D1A2EE61A0200C09881 /* Solana in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -88,6 +96,7 @@
 		8F018CB12EE2668600C09881 = {
 			isa = PBXGroup;
 			children = (
+				8F018CF12EE3276800C09881 /* env.plist */,
 				8F018CBC2EE2668600C09881 /* TradeBot */,
 				8F018CD32EE2668A00C09881 /* TradeBotTests */,
 				8F018CDD2EE2668A00C09881 /* TradeBotUITests */,
@@ -125,6 +134,7 @@
 			);
 			name = TradeBot;
 			packageProductDependencies = (
+				8F018D192EE61A0200C09881 /* Solana */,
 			);
 			productName = TradeBot;
 			productReference = 8F018CBA2EE2668600C09881 /* TradeBot.app */;
@@ -208,6 +218,9 @@
 			);
 			mainGroup = 8F018CB12EE2668600C09881;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8F018D182EE61A0200C09881 /* XCLocalSwiftPackageReference "../../Downloads/Solana.Swift-master" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8F018CBB2EE2668600C09881 /* Products */;
 			projectDirPath = "";
@@ -225,6 +238,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8F018CF22EE3277500C09881 /* env.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -292,8 +306,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = TradeBot/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -319,8 +332,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = TradeBot/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -388,6 +400,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
@@ -445,6 +458,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
@@ -563,6 +577,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		8F018D182EE61A0200C09881 /* XCLocalSwiftPackageReference "../../Downloads/Solana.Swift-master" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../../Downloads/Solana.Swift-master";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8F018D192EE61A0200C09881 /* Solana */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Solana;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8F018CB22EE2668600C09881 /* Project object */;
 }
